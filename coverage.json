@@ -1,14 +1,13 @@
 {
-  "updated_at": "2026-12-27T05:43:35.662880+00:00",
+  "updated_at": "2026-12-27T13:14:35.137013+00:00",
   "entries": 217,
   "unique_names": 211,
-  "active_unique_names": 156,
-  "active_entries": 162,
+  "active_unique_names": 157,
+  "active_entries": 163,
   "programmes": 18438,
   "statuses": {
     "no_verified_schedule": 54,
-    "current": 156,
-    "no_current_programme": 1
+    "current": 157
   },
   "sources": {
     "vinny": {
@@ -33,7 +32,7 @@
     },
     "sports": {
       "channels": 81,
-      "with_non_placeholder_programmes": 75
+      "with_non_placeholder_programmes": 74
     },
     "xsports": {
       "channels": 1,
@@ -1176,7 +1175,7 @@
     },
     {
       "name": "INVESTIGAÇÃO DISCOVERY HD",
-      "status": "no_current_programme",
+      "status": "current",
       "source": "vinny",
       "source_id": "InvestigationDiscovery.br",
       "programmes": 147,
