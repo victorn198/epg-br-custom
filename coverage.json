@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-30T06:23:26.616282+00:00",
+  "updated_at": "2026-12-30T19:30:14.088104+00:00",
   "entries": 217,
   "unique_names": 211,
   "active_unique_names": 157,
   "active_entries": 163,
-  "programmes": 32598,
+  "programmes": 34795,
   "statuses": {
     "no_verified_schedule": 53,
     "current": 157,
@@ -114,45 +114,45 @@
       "status": "current",
       "source": "vinny",
       "source_id": "JovemPanNews.br",
-      "programmes": 93,
+      "programmes": 99,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT INTERNACIONAL (NA)",
       "status": "current",
       "source": "vinny",
       "source_id": "SbtInternacional.br",
-      "programmes": 120,
+      "programmes": 124,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "BAND HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Band.br",
-      "programmes": 144,
+      "programmes": 158,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "BAND NEWS HD",
       "status": "current",
       "source": "vinny",
       "source_id": "BandNews.br",
-      "programmes": 171,
+      "programmes": 186,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "NOVO TEMPO",
       "status": "current",
       "source": "vinny",
       "source_id": "NovoTempo.br",
-      "programmes": 272,
+      "programmes": 291,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "NSC HD (NA)",
@@ -163,18 +163,18 @@
       "status": "current",
       "source": "vinny",
       "source_id": "GloboInternacional.br",
-      "programmes": 140,
+      "programmes": 157,
       "first": "20261225235551 -0300",
-      "last": "20270102022500 -0300"
+      "last": "20270102140000 -0300"
     },
     {
       "name": "GLOOB HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Gloob.br",
-      "programmes": 510,
+      "programmes": 548,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "NSC HD",
@@ -185,36 +185,36 @@
       "status": "current",
       "source": "vinny",
       "source_id": "GloboNews.br",
-      "programmes": 134,
+      "programmes": 143,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO BRASILIA",
       "status": "current",
       "source": "vinny",
       "source_id": "TVGloboBrasilia.br",
-      "programmes": 156,
+      "programmes": 163,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO TV GAZETE VITORIA HD",
       "status": "current",
       "source": "vinny",
       "source_id": "GloboTvGazeteVitoria.br",
-      "programmes": 151,
+      "programmes": 158,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO TV TEM SOROCABA",
       "status": "current",
       "source": "vinny",
       "source_id": "TVTEMSorocaba.br",
-      "programmes": 154,
+      "programmes": 161,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO PORTUGAL HD",
@@ -225,144 +225,144 @@
       "status": "current",
       "source": "vinny",
       "source_id": "GloboSat.br",
-      "programmes": 371,
+      "programmes": 395,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO EPTV CAMPINAS",
       "status": "current",
       "source": "vinny",
       "source_id": "EPTVCampinaseregiao.br",
-      "programmes": 162,
+      "programmes": 170,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "Domingao",
       "status": "current",
       "source": "vinny",
       "source_id": "Domingao.br",
-      "programmes": 42,
+      "programmes": 45,
       "first": "20261225235551 -0300",
-      "last": "20270101230000 -0300"
+      "last": "20270102110000 -0300"
     },
     {
       "name": "GLOBO FORTALEZA",
       "status": "current",
       "source": "vinny",
       "source_id": "GloboFortaleza.br",
-      "programmes": 150,
+      "programmes": 154,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO MINAS HEVC",
       "status": "current",
       "source": "vinny",
       "source_id": "TVGloboMinas.br",
-      "programmes": 152,
+      "programmes": 154,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO NORDESTE HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TVGloboNordeste.br",
-      "programmes": 155,
+      "programmes": 162,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO RBS PORTO ALGRE",
       "status": "current",
       "source": "vinny",
       "source_id": "RBSTVPortoAlegre.br",
-      "programmes": 150,
+      "programmes": 154,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO RJ HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TVGloboRiodeJaneiro.br",
-      "programmes": 157,
+      "programmes": 164,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO RPC TV",
       "status": "current",
       "source": "vinny",
       "source_id": "RPCTV.br",
-      "programmes": 152,
+      "programmes": 160,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO SP HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TVGloboSaoPaulo.br",
-      "programmes": 157,
+      "programmes": 164,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO TV CABUGI",
       "status": "current",
       "source": "vinny",
       "source_id": "InterTVCabugi.br",
-      "programmes": 150,
+      "programmes": 154,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO TV TEM BAURU",
       "status": "current",
       "source": "vinny",
       "source_id": "TVTEMBauru.br",
-      "programmes": 154,
+      "programmes": 161,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO TV TRIBUNA SANTOS",
       "status": "current",
       "source": "vinny",
       "source_id": "TvTribunaSantos.br",
-      "programmes": 155,
+      "programmes": 162,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO TV VERDES MARES FORTALEZA",
       "status": "current",
       "source": "vinny",
       "source_id": "GloboTvVerdesMaresFortaleza.br",
-      "programmes": 42,
+      "programmes": 45,
       "first": "20261225235551 -0300",
-      "last": "20270101230000 -0300"
+      "last": "20270102110000 -0300"
     },
     {
       "name": "GLOBO TV VANGUARDA S.J DOS CAMPOS",
       "status": "current",
       "source": "vinny",
       "source_id": "TvVanguarda.br",
-      "programmes": 159,
+      "programmes": 167,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO TV TEM SÃO JOSÉ DO RIO PRETO",
       "status": "current",
       "source": "vinny",
       "source_id": "TVTEMSaoJosedoRioPreto.br",
-      "programmes": 150,
+      "programmes": 154,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO TV BELEM",
@@ -378,216 +378,216 @@
       "status": "current",
       "source": "vinny",
       "source_id": "TVBahia.br",
-      "programmes": 150,
+      "programmes": 157,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO CUIABA",
       "status": "current",
       "source": "vinny",
       "source_id": "GloboCuiaba.br",
-      "programmes": 150,
+      "programmes": 154,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO ANHANGUERA GOIANIA",
       "status": "current",
       "source": "vinny",
       "source_id": "TVAnhangueraGoiania.br",
-      "programmes": 152,
+      "programmes": 159,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GLOBO AMAZONAS",
       "status": "current",
       "source": "vinny",
       "source_id": "GloboAmazonas.br",
-      "programmes": 150,
+      "programmes": 154,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Record.br",
-      "programmes": 156,
+      "programmes": 165,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD NEWS HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordNews.br",
-      "programmes": 207,
+      "programmes": 217,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD SP HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Record.br",
-      "programmes": 156,
+      "programmes": 165,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD RS HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordRS.br",
-      "programmes": 134,
+      "programmes": 140,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD PARÁ HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordPara.br",
-      "programmes": 133,
+      "programmes": 139,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD NATAL HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordNatal.br",
-      "programmes": 133,
+      "programmes": 139,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD MANAUS HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordTVManaus.br",
-      "programmes": 133,
+      "programmes": 139,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD GO HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordTVGoias.br",
-      "programmes": 133,
+      "programmes": 139,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD CAMPINAS HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordCampinas.br",
-      "programmes": 133,
+      "programmes": 139,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD BRASÍLIA HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordTVBrasilia.br",
-      "programmes": 133,
+      "programmes": 139,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD RJ",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordTVRio.br",
-      "programmes": 126,
+      "programmes": 132,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RECORD BELO HORIZONTE HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RecordBeloHorizonte.br",
-      "programmes": 133,
+      "programmes": 139,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "REDE TV",
       "status": "current",
       "source": "vinny",
       "source_id": "RedeTV.br",
-      "programmes": 135,
+      "programmes": 147,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CANAL BRASIL",
       "status": "current",
       "source": "vinny",
       "source_id": "CanalBrasil.br",
-      "programmes": 220,
+      "programmes": 229,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CNN BRASIL",
       "status": "current",
       "source": "vinny",
       "source_id": "CNNBrasil.br",
-      "programmes": 156,
+      "programmes": 163,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CANCAO NOVA",
       "status": "current",
       "source": "vinny",
       "source_id": "TVCancaoNova.br",
-      "programmes": 248,
+      "programmes": 264,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TV APARECIDA HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TVAparecida.br",
-      "programmes": 206,
+      "programmes": 217,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "REDE VIDA HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RedeVida.br",
-      "programmes": 291,
+      "programmes": 307,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CURTA HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Curta.br",
-      "programmes": 198,
+      "programmes": 210,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT HD",
       "status": "current",
       "source": "vinny",
       "source_id": "SBTNacional.br",
-      "programmes": 103,
+      "programmes": 107,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT(GO)",
@@ -598,54 +598,54 @@
       "status": "current",
       "source": "vinny",
       "source_id": "SbtTvDifusora.br",
-      "programmes": 120,
+      "programmes": 124,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT SP",
       "status": "current",
       "source": "vinny",
       "source_id": "SBTNacional.br",
-      "programmes": 103,
+      "programmes": 107,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT SP 4K",
       "status": "current",
       "source": "vinny",
       "source_id": "SBTNacional.br",
-      "programmes": 103,
+      "programmes": 107,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT RJ HD",
       "status": "current",
       "source": "vinny",
       "source_id": "SbtRj.br",
-      "programmes": 111,
+      "programmes": 116,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT PR HD",
       "status": "current",
       "source": "vinny",
       "source_id": "SbtPr.br",
-      "programmes": 120,
+      "programmes": 124,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT PI HD",
       "status": "current",
       "source": "vinny",
       "source_id": "SbtPi.br",
-      "programmes": 120,
+      "programmes": 124,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SBT BRASILIA 4K",
@@ -656,225 +656,225 @@
       "status": "current",
       "source": "vinny",
       "source_id": "SbtNordeste.br",
-      "programmes": 120,
+      "programmes": 124,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "FUTURA",
       "status": "current",
       "source": "vinny",
       "source_id": "Futura.br",
-      "programmes": 464,
+      "programmes": 499,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "GNT",
       "status": "current",
       "source": "vinny",
       "source_id": "GNT.br",
-      "programmes": 216,
+      "programmes": 229,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "RIT TV HD",
       "status": "current",
       "source": "vinny",
       "source_id": "RITTV.br",
-      "programmes": 249,
+      "programmes": 265,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SONY HD",
       "status": "current",
       "source": "vinny",
       "source_id": "SonyChannel.br",
-      "programmes": 150,
+      "programmes": 168,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TBS HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Tbs.br",
-      "programmes": 205,
+      "programmes": 221,
       "first": "20261225235551 -0300",
-      "last": "20270102000700 -0300"
+      "last": "20270102133800 -0300"
     },
     {
       "name": "TNT",
       "status": "current",
       "source": "vinny",
       "source_id": "Tnt.br",
-      "programmes": 214,
+      "programmes": 230,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TV BRASIL HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TVBrasil.br",
-      "programmes": 373,
+      "programmes": 413,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "VIVA HD",
       "status": "current",
       "source": "vinny",
       "source_id": "CanalViva.br",
-      "programmes": 207,
+      "programmes": 220,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "WARNER CHANNEL HD",
       "status": "current",
       "source": "vinny",
       "source_id": "WarnerChannel.br",
-      "programmes": 333,
+      "programmes": 363,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "WOOHOO",
       "status": "current",
       "source": "vinny",
       "source_id": "WooHoo.br",
-      "programmes": 536,
+      "programmes": 577,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "A&E HD",
       "status": "current",
       "source": "vinny",
       "source_id": "AE.br",
-      "programmes": 280,
+      "programmes": 302,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "AMC HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Amc.br",
-      "programmes": 131,
+      "programmes": 143,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "ANIMAL PLANET HD",
       "status": "current",
       "source": "vinny",
       "source_id": "AnimalPlanet.br",
-      "programmes": 229,
+      "programmes": 242,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "COMEDY CENTRAL HD",
       "status": "current",
       "source": "vinny",
       "source_id": "ComedyCentral.br",
-      "programmes": 204,
+      "programmes": 217,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISCOVERY CHANNEL HD",
       "status": "current",
       "source": "vinny",
       "source_id": "DiscoveryChannel.br",
-      "programmes": 215,
+      "programmes": 227,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISCOVERY H&H HD",
       "status": "current",
       "source": "vinny",
       "source_id": "DiscoveryHomeHealth.br",
-      "programmes": 196,
+      "programmes": 206,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISCOVERY ID HD",
       "status": "current",
       "source": "vinny",
       "source_id": "DiscoveryId.br",
-      "programmes": 254,
+      "programmes": 269,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISCOVERY SCIENCE",
       "status": "current",
       "source": "vinny",
       "source_id": "DiscoveryScience.br",
-      "programmes": 214,
+      "programmes": 228,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISCOVERY THEATER HD",
       "status": "current",
       "source": "vinny",
       "source_id": "DiscoveryTheater.br",
-      "programmes": 210,
+      "programmes": 224,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISCOVERY TURBO HD",
       "status": "current",
       "source": "vinny",
       "source_id": "DiscoveryTurbo.br",
-      "programmes": 244,
+      "programmes": 261,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "E! HD",
       "status": "current",
       "source": "vinny",
       "source_id": "EEntertainmentTelevision.br",
-      "programmes": 197,
+      "programmes": 209,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "FOOD NETWORK HD",
       "status": "current",
       "source": "vinny",
       "source_id": "FoodNetwork.br",
-      "programmes": 323,
+      "programmes": 339,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HISTORY CHANNEL HD",
       "status": "current",
       "source": "vinny",
       "source_id": "History.br",
-      "programmes": 215,
+      "programmes": 228,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HISTORY 2 HD",
       "status": "current",
       "source": "vinny",
       "source_id": "History2.br",
-      "programmes": 246,
+      "programmes": 260,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "NAT GEO HD",
@@ -889,45 +889,45 @@
       "status": "current",
       "source": "vinny",
       "source_id": "TLC.br",
-      "programmes": 276,
+      "programmes": 291,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "PRIME BOX",
       "status": "current",
       "source": "vinny",
       "source_id": "PrimeBoxBrazil.br",
-      "programmes": 395,
+      "programmes": 433,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CINE PIPOCA",
       "status": "current",
       "source": "vinny",
       "source_id": "CinePipoca.br",
-      "programmes": 89,
+      "programmes": 92,
       "first": "20261225235551 -0300",
-      "last": "20270102023000 -0300"
+      "last": "20270102134000 -0300"
     },
     {
       "name": "STAR CHANNEL",
       "status": "current",
       "source": "vinny",
       "source_id": "StarChannel.br",
-      "programmes": 176,
+      "programmes": 189,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "BAND SPORTS",
       "status": "current",
       "source": "vinny",
       "source_id": "BandSports.br",
-      "programmes": 185,
+      "programmes": 196,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CANAL OFF",
@@ -938,54 +938,54 @@
       "status": "current",
       "source": "vinny",
       "source_id": "Combate.br",
-      "programmes": 85,
+      "programmes": 92,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "ESPN",
       "status": "current",
       "source": "vinny",
       "source_id": "ESPN.br",
-      "programmes": 135,
+      "programmes": 143,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "ESPN HD",
       "status": "current",
       "source": "vinny",
       "source_id": "ESPN.br",
-      "programmes": 135,
+      "programmes": 143,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "ESPN 2 HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Espn2.br",
-      "programmes": 119,
+      "programmes": 125,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "ESPN 3 HD",
       "status": "current",
       "source": "vinny",
       "source_id": "ESPN3.br",
-      "programmes": 120,
+      "programmes": 130,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "ESPN BRASIL HD",
       "status": "current",
       "source": "vinny",
       "source_id": "ESPN.br",
-      "programmes": 135,
+      "programmes": 143,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "ESPN EXTRA HD",
@@ -996,9 +996,9 @@
       "status": "current",
       "source": "vinny",
       "source_id": "FishTV.br",
-      "programmes": 271,
+      "programmes": 290,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "FOX SPORTS HD",
@@ -1062,18 +1062,18 @@
       "status": "current",
       "source": "vinny",
       "source_id": "PremiereClubes.br",
-      "programmes": 281,
+      "programmes": 295,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SPORTV HD",
       "status": "current",
       "source": "vinny",
       "source_id": "SporTV.br",
-      "programmes": 190,
+      "programmes": 207,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SPORTV 2 HD",
@@ -1089,9 +1089,9 @@
       "status": "current",
       "source": "vinny",
       "source_id": "SporTV3.br",
-      "programmes": 95,
+      "programmes": 101,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CONMEBOL TV 1",
@@ -1110,9 +1110,9 @@
       "status": "current",
       "source": "vinny",
       "source_id": "CartoonNetwork.br",
-      "programmes": 838,
+      "programmes": 886,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "BABY TV",
@@ -1127,9 +1127,9 @@
       "status": "current",
       "source": "vinny",
       "source_id": "DiscoveryKids.br",
-      "programmes": 821,
+      "programmes": 870,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISNEY CHANNEL",
@@ -1152,108 +1152,108 @@
       "status": "current",
       "source": "vinny",
       "source_id": "Cartoonito.br",
-      "programmes": 1189,
+      "programmes": 1268,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISCOVERY TLC",
       "status": "current",
       "source": "vinny",
       "source_id": "TLC.br",
-      "programmes": 276,
+      "programmes": 291,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISCOVERY WORLD HD",
       "status": "current",
       "source": "vinny",
       "source_id": "DiscoveryWorld.br",
-      "programmes": 364,
+      "programmes": 385,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "INVESTIGAÇÃO DISCOVERY HD",
       "status": "current",
       "source": "vinny",
       "source_id": "InvestigationDiscovery.br",
-      "programmes": 252,
+      "programmes": 267,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TRAVEL BOX HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TravelBoxBrazil.br",
-      "programmes": 525,
+      "programmes": 568,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CULTURA",
       "status": "current",
       "source": "vinny",
       "source_id": "TVCultura.br",
-      "programmes": 414,
+      "programmes": 445,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TOONCAST HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Tooncast.br",
-      "programmes": 861,
+      "programmes": 924,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "ZOOMOO",
       "status": "current",
       "source": "vinny",
       "source_id": "Zoomoo.br",
-      "programmes": 1361,
+      "programmes": 1562,
       "first": "20261225235551 -0300",
-      "last": "20270102022300 -0300"
+      "last": "20270102125200 -0300"
     },
     {
       "name": "ARTE 1",
       "status": "current",
       "source": "vinny",
       "source_id": "Arte1.br",
-      "programmes": 197,
+      "programmes": 207,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "AXN HD",
       "status": "current",
       "source": "vinny",
       "source_id": "AXN.br",
-      "programmes": 197,
+      "programmes": 210,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CANAL SONY HD",
       "status": "current",
       "source": "vinny",
       "source_id": "SonyChannel.br",
-      "programmes": 150,
+      "programmes": 168,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CINEMAX HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Cinemax.br",
-      "programmes": 126,
+      "programmes": 135,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "FOX HD",
@@ -1276,72 +1276,72 @@
       "status": "current",
       "source": "vinny",
       "source_id": "HBO2.br",
-      "programmes": 97,
+      "programmes": 103,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HBO FAMILY HD",
       "status": "current",
       "source": "vinny",
       "source_id": "HBOFamily.br",
-      "programmes": 113,
+      "programmes": 120,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HBO PLUS HD",
       "status": "current",
       "source": "vinny",
       "source_id": "HBOPlus.br",
-      "programmes": 89,
+      "programmes": 95,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HBO XTREME HD",
       "status": "current",
       "source": "vinny",
       "source_id": "HBOXtreme.br",
-      "programmes": 92,
+      "programmes": 98,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HBO POP HD",
       "status": "current",
       "source": "vinny",
       "source_id": "HBOPop.br",
-      "programmes": 104,
+      "programmes": 110,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HBO MUNDI HD",
       "status": "current",
       "source": "vinny",
       "source_id": "HBOMundi.br",
-      "programmes": 93,
+      "programmes": 97,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HBO SIGNATURE HD",
       "status": "current",
       "source": "vinny",
       "source_id": "HBOSignature.br",
-      "programmes": 135,
+      "programmes": 145,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "LIFETIME HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Lifetime.br",
-      "programmes": 121,
+      "programmes": 128,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "MAX HD",
@@ -1356,9 +1356,9 @@
       "status": "current",
       "source": "vinny",
       "source_id": "Megapix.br",
-      "programmes": 88,
+      "programmes": 94,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "PARAMOUNT HD",
@@ -1369,90 +1369,90 @@
       "status": "current",
       "source": "vinny",
       "source_id": "Space.br",
-      "programmes": 160,
+      "programmes": 174,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "STUDIO UNIVERSAL HD",
       "status": "current",
       "source": "vinny",
       "source_id": "StudioUniversal.br",
-      "programmes": 121,
+      "programmes": 129,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "SYFY HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Syfy.br",
-      "programmes": 135,
+      "programmes": 189,
       "first": "20261225235551 -0300",
-      "last": "20270101190203 -0300"
+      "last": "20270102131000 -0300"
     },
     {
       "name": "TCM HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Tcm.br",
-      "programmes": 121,
+      "programmes": 133,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TELECINE ACTION HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TelecineAction.br",
-      "programmes": 91,
+      "programmes": 96,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TELECINE CULT HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TelecineCult.br",
-      "programmes": 93,
+      "programmes": 99,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TELECINE FUN HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TelecineFun.br",
-      "programmes": 104,
+      "programmes": 111,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TELECINE PIPOCA HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TelecinePipoca.br",
-      "programmes": 93,
+      "programmes": 98,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TELECINE PREMIUM HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TelecinePremium.br",
-      "programmes": 95,
+      "programmes": 100,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TNT SERIES HD",
       "status": "current",
       "source": "vinny",
       "source_id": "TntSeries.br",
-      "programmes": 250,
+      "programmes": 265,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "IURD TV",
@@ -1463,18 +1463,18 @@
       "status": "current",
       "source": "vinny",
       "source_id": "RedeGospel.br",
-      "programmes": 182,
+      "programmes": 198,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TV APARECIDA",
       "status": "current",
       "source": "vinny",
       "source_id": "TVAparecida.br",
-      "programmes": 206,
+      "programmes": 217,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "REDE SUPER",
@@ -1490,90 +1490,90 @@
       "status": "current",
       "source": "vinny",
       "source_id": "RedeFamilia.br",
-      "programmes": 291,
+      "programmes": 309,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "CANÇÃO NOVA",
       "status": "current",
       "source": "vinny",
       "source_id": "TVCancaoNova.br",
-      "programmes": 248,
+      "programmes": 264,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "TV GAZETA",
       "status": "current",
       "source": "vinny",
       "source_id": "TVGazeta.br",
-      "programmes": 83,
+      "programmes": 90,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "HGTV HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Hgtv.br",
-      "programmes": 313,
+      "programmes": 333,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "UNIVERSAL CHANNEL",
       "status": "current",
       "source": "vinny",
       "source_id": "TVUniversal.br",
-      "programmes": 197,
+      "programmes": 209,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "BIS HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Bis.br",
-      "programmes": 231,
+      "programmes": 246,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "MTV HD",
       "status": "current",
       "source": "vinny",
       "source_id": "MTV.br",
-      "programmes": 220,
+      "programmes": 238,
       "first": "20261227152629 -0300",
-      "last": "20270102024500 -0300"
+      "last": "20270102130500 -0300"
     },
     {
       "name": "MUSIC BOX",
       "status": "current",
       "source": "vinny",
       "source_id": "MusicBoxBrazil.br",
-      "programmes": 951,
+      "programmes": 1034,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "VH1 MEGA HITS",
       "status": "current",
       "source": "vinny",
       "source_id": "Vh1MegaHits.br",
-      "programmes": 44,
+      "programmes": 47,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "MULTI SHOW HD",
       "status": "current",
       "source": "vinny",
       "source_id": "Multishow.br",
-      "programmes": 308,
+      "programmes": 332,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "FAZENDA 1 ᴿᴬᵂ",
@@ -1612,72 +1612,72 @@
       "status": "current",
       "source": "vinny",
       "source_id": "CazeTV.br",
-      "programmes": 81,
+      "programmes": 88,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISNEY+ XSPORTS BRASIL ᴴᴰ",
       "status": "current",
       "source": "vinny",
       "source_id": "DisneyPlusXsportsBrasil.br",
-      "programmes": 110,
+      "programmes": 118,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISNEY+ ESPN ᴴᴰ",
       "status": "current",
       "source": "vinny",
       "source_id": "DisneyPlusEspn.br",
-      "programmes": 135,
+      "programmes": 143,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISNEY+ ESPN 2 ᴴᴰ",
       "status": "current",
       "source": "vinny",
       "source_id": "DisneyPlusEspn2.br",
-      "programmes": 119,
+      "programmes": 125,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISNEY+ ESPN 3 ᴴᴰ",
       "status": "current",
       "source": "vinny",
       "source_id": "DisneyPlusEspn3.br",
-      "programmes": 120,
+      "programmes": 130,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISNEY+ ESPN 4 ᴴᴰ",
       "status": "current",
       "source": "vinny",
       "source_id": "DisneyPlusEspn4.br",
-      "programmes": 112,
+      "programmes": 123,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISNEY+ ESPN 5 ᴴᴰ",
       "status": "current",
       "source": "vinny",
       "source_id": "DisneyPlusEspn5.br",
-      "programmes": 110,
+      "programmes": 115,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     },
     {
       "name": "DISNEY+ ESPN 6 ᴴᴰ",
       "status": "current",
       "source": "vinny",
       "source_id": "DisneyPlusEspn6.br",
-      "programmes": 106,
+      "programmes": 113,
       "first": "20261225235551 -0300",
-      "last": "20270102022120 -0300"
+      "last": "20270102125053 -0300"
     }
   ]
 }
